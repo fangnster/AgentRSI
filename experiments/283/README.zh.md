@@ -6,7 +6,7 @@
 
 我先看两份经验各自带出的下一代表现如何，再挑出较好的那份。之后我固定这个选择，换一批教学样本，看看之前挑中的那份还能不能占优。
 
-![在 AgentRSI 的 1,536 个模拟环境里，换用同分布的新教学样本后，沿用原选择的优势估计只剩原来的 8.5%，区间包含零。](transfer.png)
+![在 AgentRSI 的 1,536 个模拟环境里，换用同分布的新教学样本后，沿用原选择的优势估计只剩原来的 8.5%，区间包含零。](transfer-zh.png)
 
 [transfer.csv](transfer.csv) · [environments.csv](environments.csv) · [数据说明](../../DATA.md)
 
