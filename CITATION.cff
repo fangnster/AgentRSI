@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this collection and the individual research note for the experiment you use."
+type: dataset
+title: "AgentRSI — Evaluating recursive self-improvement in AI agents"
+authors:
+  - family-names: Fang
+    given-names: Ning
+    orcid: "https://orcid.org/0009-0007-7916-1171"
+url: "https://github.com/fangnster/AgentRSI"
+date-released: 2026-12-18
+keywords:
+  - AI agents
+  - recursive self-improvement
+  - transfer evaluation
+  - feedback budget

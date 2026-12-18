@@ -1,0 +1,4 @@
+condition,retained_advantage_pct,simultaneous_95_low_pct,simultaneous_95_high_pct
+"Original inputs and feedback","100",,
+"New feedback noise","44.6","31.8","58.2"
+"New examples and noise","8.5","-5.9","23"

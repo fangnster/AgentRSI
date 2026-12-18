@@ -1,0 +1,5 @@
+selection,mean_normalized_cost_saved_per_million_inputs
+"Choose by trial","0.10634"
+"Trial, then keep the winner","0.10465"
+"Keep the winner, no trial","0.30516"
+"Choose randomly, no trial","0.30491"
