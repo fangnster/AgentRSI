@@ -1,0 +1,9 @@
+batch_environment_teacher,change_in_mean_savings_per_million_inputs
+"A · matched · recursive","-0.003806"
+"A · matched · fixed","-0.003903"
+"A · transfer · recursive","0.051512"
+"A · transfer · fixed","0.05569"
+"B · matched · recursive","-0.004216"
+"B · matched · fixed","-0.004349"
+"B · transfer · recursive","0.0474"
+"B · transfer · fixed","0.045103"

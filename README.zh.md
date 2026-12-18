@@ -6,7 +6,7 @@
 
 一个编程智能体可以修改修错的步骤，也可以修改自己筛选经验的规则。我做 AgentRSI，想知道在相同预算下，允许它改这条规则，究竟能多带来多少好处。
 
-我先把问题缩小到一个选择。上一代留下两份经验，下一代应该继承哪一份？下面两次实验各用了 1,536 个模拟设施覆盖环境。[编程智能体的评测方案](protocol/README.zh.md)单独列出。在陌生代码库上能不能看到同样的效果，仍然要靠实验回答。
+我先把问题缩小到一个选择。上一代留下两份经验，下一代应该继承哪一份？我先在模拟设施覆盖任务里比较了几种选择，接着看后代是否更会教，以及提升迁移能力要付出什么代价。[编程智能体的评测方案](protocol/README.zh.md)单独列出。在陌生代码库上能不能看到同样的效果，仍然要靠实验回答。
 
 ## 实验 282 · 先试一试，代价多大？
 
@@ -27,6 +27,18 @@
 最后一组的区间包含零。另一种抽样方法也没能复现后两种条件之间的下降方向，因此不能把这次估计的降幅当成稳定规律。
 
 [实验 283 全文](experiments/283/README.zh.md) · [教学条件](experiments/283/transfer.csv) · [更换环境](experiments/283/environments.csv) · [网站原文](https://fangnster.pages.dev/zh/notes/agent-rsi-transfer/)
+
+## 实验 284–285 · 智能体自己学得更好，能教出更好的下一代吗？
+
+第 284 轮九项代差的校正区间都包含零。第 285 轮把两段反馈都拉齐后，老师自己的成绩提高了，15 项教学比较没有一项通过全部稳定性条件。
+
+[实验 284–285](experiments/284-285/README.zh.md) · [CSV](experiments/284-285/teaching.csv) · [网站原文](https://fangnster.pages.dev/zh/notes/agent-rsi-teaching/)
+
+## 实验 296 · 换一批练习题，为什么换了环境得分更高，留在原地反而更低？
+
+替换部分教学样本后，两批模拟中迁移表现都改善了，原环境表现却有所下降。固定选题的老师也有同样的变化。
+
+[实验 296](experiments/296/README.zh.md) · [CSV](experiments/296/tradeoff.csv) · [网站原文](https://fangnster.pages.dev/zh/notes/agent-rsi-tradeoff/)
 
 ## 数据和引用
 

@@ -1,0 +1,4 @@
+condition,generation_3_minus_2,simultaneous_95_low,simultaneous_95_high
+"Same environment · fresh inputs","0.00105","-0.00619","0.00835"
+"New environment · original learner","0.03295","-0.07413","0.13663"
+"New environment · local learner","0.0032","-0.00367","0.01011"

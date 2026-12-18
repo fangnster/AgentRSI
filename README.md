@@ -6,7 +6,7 @@
 
 I built AgentRSI to study recursive self-improvement in AI agents. A coding agent can change how it fixes a bug. It can also change how it decides which lessons to keep. I want to know what that second change buys when both agents have the same budget.
 
-I started with a smaller question. Given two learning histories, how should a learner choose which one to inherit? I tested that choice in two facility coverage simulations, each with 1,536 environments. The [coding agent evaluation](protocol/) is a proposed test. Whether the results transfer to unfamiliar codebases remains open.
+I started with a smaller question. Given two learning histories, how should a learner choose which one to inherit? I tested that choice in simulated facility coverage tasks, then asked whether later generations teach better and what it costs to improve transfer. The [coding agent evaluation](protocol/) is a proposed test. Whether the results transfer to unfamiliar codebases remains open.
 
 ## 282 · What does a short trial cost?
 
@@ -27,6 +27,18 @@ I chose a history with the benefit of hindsight, then held the choice fixed. I e
 The interval includes zero. A separate sampling check also failed to reproduce the direction of the change between the last two conditions. I would treat the size of the drop with caution.
 
 [Read experiment 283](experiments/283/) · [Teaching conditions](experiments/283/transfer.csv) · [Environment changes](experiments/283/environments.csv) · [Original note](https://fangnster.pages.dev/notes/agent-rsi-transfer/)
+
+## Experiments 284–285 · Does a better learner make a better teacher?
+
+All nine adjusted intervals included zero in experiment 284. With feedback equalized at both stages in 285, teachers improved on their own tasks, yet none of 15 teaching comparisons passed every stability check.
+
+[Experiments 284–285](experiments/284-285/README.md) · [CSV](experiments/284-285/teaching.csv) · [Original note](https://fangnster.pages.dev/notes/agent-rsi-teaching/)
+
+## Experiment 296 · When better transfer comes at a cost at home
+
+Replacing some examples improved transfer and reduced performance at home in both replay batches. Teachers using a fixed selection rule showed the same pattern.
+
+[Experiment 296](experiments/296/README.md) · [CSV](experiments/296/tradeoff.csv) · [Original note](https://fangnster.pages.dev/notes/agent-rsi-tradeoff/)
 
 ## Data and citation
 
