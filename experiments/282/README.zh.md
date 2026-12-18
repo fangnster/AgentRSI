@@ -8,7 +8,7 @@
 
 ![在 AgentRSI 的 1,536 个模拟环境里，拿三分之一反馈预算试学的平均得分是 0.10634，直接沿用上代胜者并把预算全部用于正式学习的平均得分是 0.30516。](feedback-budget-zh.png)
 
-[budget.csv](budget.csv) · [contrasts.csv](contrasts.csv) · [数据说明](../../DATA.md)
+[budget.csv](budget.csv) · [contrasts.csv](contrasts.csv) · [数据说明](../../DATA.zh.md)
 
 ## 试一次要花掉什么？
 

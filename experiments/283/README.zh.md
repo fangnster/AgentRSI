@@ -8,7 +8,7 @@
 
 ![在 AgentRSI 的 1,536 个模拟环境里，换用同分布的新教学样本后，沿用原选择的优势估计只剩原来的 8.5%，区间包含零。](transfer-zh.png)
 
-[transfer.csv](transfer.csv) · [environments.csv](environments.csv) · [数据说明](../../DATA.md)
+[transfer.csv](transfer.csv) · [environments.csv](environments.csv) · [数据说明](../../DATA.zh.md)
 
 ## 我到底选了什么？
 

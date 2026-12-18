@@ -8,7 +8,7 @@
 
 ![两批回放中，递归组与固定组更换样本后，在原环境中得分降低，迁移时得分提高。](tradeoff-zh.png)
 
-[tradeoff.csv](tradeoff.csv) · [数据说明](../../DATA.md)
+[tradeoff.csv](tradeoff.csv) · [数据说明](../../DATA.zh.md)
 
 ## 先看同一位老师换题前后的差别
 

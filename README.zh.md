@@ -56,4 +56,4 @@
 
 ## 数据和引用
 
-[数据说明](DATA.md)列出了单位、区间和计算方法。仓库只提供汇总数据，核心实现和逐次模拟记录未公开。引用具体实验时，请注明实验编号和原文链接。另有 [CITATION.cff](CITATION.cff) 与 [BibTeX](references.bib) 可用。
+[数据说明](DATA.zh.md)列出了单位、区间和计算方法。仓库只提供汇总数据，核心实现和逐次模拟记录未公开。引用具体实验时，请注明实验编号和原文链接。另有 [CITATION.cff](CITATION.cff) 与 [BibTeX](references.bib) 可用。

@@ -8,7 +8,7 @@
 
 ![第 284 轮展示的三项代差区间均包含零。](teaching-zh.png)
 
-[teaching.csv](teaching.csv) · [数据说明](../../DATA.md)
+[teaching.csv](teaching.csv) · [数据说明](../../DATA.zh.md)
 
 ## 把老师和学生的成绩分开看
 
