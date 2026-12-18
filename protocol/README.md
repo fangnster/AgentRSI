@@ -1,4 +1,4 @@
-[AgentRSI](../README.md) · Proposed evaluation protocol · [中文](README.zh.md)
+[AgentRSI](../README.md) · Proposed evaluation protocol · [Simplified Chinese](README.zh.md)
 
 # Did the coding agent learn, or did it just get another try?
 

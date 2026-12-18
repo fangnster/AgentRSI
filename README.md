@@ -1,6 +1,6 @@
 # AgentRSI · Recursive self-improvement in AI agents
 
-[Ning Fang](https://fangnster.pages.dev/about/) · [Research homepage](https://fangnster.pages.dev/research/agent-rsi/) · [中文](README.zh.md)
+[Ning Fang](https://fangnster.pages.dev/about/) · [Research homepage](https://fangnster.pages.dev/research/agent-rsi/) · [Simplified Chinese](README.zh.md)
 
 **Can an agent learn which experiences to keep?** AgentRSI tests whether a choice that worked once still helps a new learner when examples, feedback or environments change.
 

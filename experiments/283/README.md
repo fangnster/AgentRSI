@@ -1,4 +1,4 @@
-[AgentRSI](../../README.md) · Experiment 283 · [中文](README.zh.md)
+[AgentRSI](../../README.md) · Experiment 283 · [Simplified Chinese](README.zh.md)
 
 # How much of a learning advantage survives a new set of examples?
 

@@ -1,4 +1,4 @@
-[AgentRSI](../../README.md) · Experiment 282 · [中文](README.zh.md)
+[AgentRSI](../../README.md) · Experiment 282 · [Simplified Chinese](README.zh.md)
 
 # How much feedback should an agent spend choosing what to learn?
 

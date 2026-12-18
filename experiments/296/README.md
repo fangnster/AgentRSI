@@ -1,4 +1,4 @@
-[AgentRSI](../../README.md) · Experiment 296 · [中文](README.zh.md)
+[AgentRSI](../../README.md) · Experiment 296 · [Simplified Chinese](README.zh.md)
 
 # When better transfer comes at a cost at home
 

@@ -1,4 +1,4 @@
-[AgentRSI](../../README.md) · Experiments 284–285 · [中文](README.zh.md)
+[AgentRSI](../../README.md) · Experiments 284–285 · [Simplified Chinese](README.zh.md)
 
 # Does a better learner make a better teacher?
 
