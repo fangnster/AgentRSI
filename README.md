@@ -1,44 +1,58 @@
-# AgentRSI
-
-**Does a better learning rule help on the next task?**
+# AgentRSI · Recursive self-improvement in AI agents
 
 [Ning Fang](https://fangnster.pages.dev/about/) · [Research homepage](https://fangnster.pages.dev/research/agent-rsi/) · [中文](README.zh.md)
 
-I built AgentRSI to study recursive self-improvement in AI agents. A coding agent can change how it fixes a bug. It can also change how it decides which lessons to keep. I want to know what that second change buys when both agents have the same budget.
+**Can an agent learn which experiences to keep?** AgentRSI tests whether a choice that worked once still helps a new learner when examples, feedback or environments change.
 
-I started with a smaller question. Given two learning histories, how should a learner choose which one to inherit? I tested that choice in simulated facility coverage tasks, then asked whether later generations teach better and what it costs to improve transfer. The [coding agent evaluation](protocol/) is a proposed test. Whether the results transfer to unfamiliar codebases remains open.
+## 8.5% of the original advantage remained in the transfer test
 
-## 282 · What does a short trial cost?
+In **1,536 simulated environments**, selecting the better of two learning histories in hindsight beat choosing at random. After changing the teaching examples and feedback noise, the estimated share of that advantage retained was **8.5%**. The adjusted 95% interval **(−5.9% to 23.0%)** includes zero, so the experiment leaves the transfer benefit uncertain.
 
-Each learner received 46,080 units of feedback. Trying both histories used a third of that budget. The trial group scored **0.10634**, compared with **0.30516** for the learner that kept the previous winner and spent the full budget on learning.
+![Experiment 283. The original advantage is 100%. Changing feedback noise alone leaves 44.6%. New examples and noise leave an estimated 8.5%.](experiments/283/transfer.png)
 
-![Mean scores for four selection methods. Both groups paying for trials score near 0.105. The two groups skipping trials score near 0.305.](experiments/282/feedback-budget.png)
+### Experiment 283 · What carried over?
 
-What if both learners pay for a trial, but only one uses the results? The estimated gain from using the trial results is **+0.00169**. The simultaneous 95% interval spans zero (−0.00036 to +0.00456). This design discarded trial examples and temporary weights.
-
-[Read experiment 282](experiments/282/) · [Group scores](experiments/282/budget.csv) · [Paired differences](experiments/282/contrasts.csv) · [Original note](https://fangnster.pages.dev/notes/agent-rsi-feedback-budget/)
-
-## 283 · What survives a new set of teaching examples?
-
-I chose a history with the benefit of hindsight, then held the choice fixed. I evaluated it on fresh inputs in every condition. With new teaching examples and new feedback noise, the estimated advantage over random inheritance fell to **8.5% of the original advantage**.
-
-![The original advantage is the 100% reference. New feedback noise leaves 44.6%. Fresh teaching examples and noise leave 8.5%, with an interval from −5.9% to 23.0%.](experiments/283/transfer.png)
-
-The interval includes zero. A separate sampling check also failed to reproduce the direction of the change between the last two conditions. I would treat the size of the drop with caution.
+The learner chose two of 16 facilities and incurred the lower cost. The selection of a learning history stayed fixed. Each evaluation used fresh, held-out inputs. Changing feedback noise alone left 44.6% of the original advantage. A second sampling method did not reproduce the direction of the change from noise alone to new examples plus noise.
 
 [Read experiment 283](experiments/283/) · [Teaching conditions](experiments/283/transfer.csv) · [Environment changes](experiments/283/environments.csv) · [Original note](https://fangnster.pages.dev/notes/agent-rsi-transfer/)
 
-## Experiments 284–285 · Does a better learner make a better teacher?
+## What the controls reveal
 
-All nine adjusted intervals included zero in experiment 284. With feedback equalized at both stages in 285, teachers improved on their own tasks, yet none of 15 teaching comparisons passed every stability check.
+| Evaluation question | Result | Design implication |
+|---|---|---|
+| What does experimentation cost? | Trials consumed 15,360 of 46,080 feedback units. | Charge exploration to the same budget as learning. |
+| Does transfer come at a cost? | Both replay batches improved on transfer and lost ground in the original environment. | Report both outcomes against a fixed rule. |
+| Do better agents teach better? | None of 15 teaching comparisons met every stability criterion in experiment 285. | Measure the next learner’s performance separately. |
+
+### Experiment 282 · Separate the cost of a trial from the value of its result
+
+Trying both histories and choosing by trial scored **0.10634**. Keeping the previous winner without a trial scored **0.30516**. Scores measure normalized cost saved per million inputs. Higher is better. Trials discarded their examples and temporary weights, leaving less feedback for learning.
+
+![Mean scores for four selection rules with and without paid trials.](experiments/282/feedback-budget.png)
+
+When both groups paid for the trial, using its result added **0.00169** over keeping the previous winner (simultaneous 95% interval −0.00036 to +0.00456). This comparison isolates the value of the selection decision.
+
+[Read experiment 282](experiments/282/) · [Group scores](experiments/282/budget.csv) · [Paired differences](experiments/282/contrasts.csv) · [Original note](https://fangnster.pages.dev/notes/agent-rsi-feedback-budget/)
+
+### Experiment 296 · Check performance at home and away
+
+Two batches covered **6,912 original-environment tests and 2,304 transfer tests**. Replacing some teaching examples improved transfer scores by 0.051512 and 0.047400 in the recursive group. Original-environment scores fell by 0.003806 and 0.004216. A fixed selection rule showed the same pattern, so the gain cannot be attributed to recursion alone.
+
+![Changes in performance across two batches for recursive and fixed teaching rules.](experiments/296/tradeoff.png)
+
+[Experiment 296](experiments/296/README.md) · [CSV](experiments/296/tradeoff.csv) · [Original note](https://fangnster.pages.dev/notes/agent-rsi-tradeoff/)
+
+### Experiments 284–285 · Separate solving a task from teaching it
+
+In experiment 284 all nine adjusted intervals for differences between generations included zero. The chart shows three comparisons of generation three with generation two. Experiment 285 matched feedback during both learning and teaching. Teachers improved their own scores, but their students showed no consistent advantage across all stability checks.
+
+![Experiment 284. All three displayed intervals for the third versus second generation cross zero.](experiments/284-285/teaching.png)
 
 [Experiments 284–285](experiments/284-285/README.md) · [CSV](experiments/284-285/teaching.csv) · [Original note](https://fangnster.pages.dev/notes/agent-rsi-teaching/)
 
-## Experiment 296 · When better transfer comes at a cost at home
+## Next test · Coding agents on unfamiliar repositories
 
-Replacing some examples improved transfer and reduced performance at home in both replay batches. Teachers using a fixed selection rule showed the same pattern.
-
-[Experiment 296](experiments/296/README.md) · [CSV](experiments/296/tradeoff.csv) · [Original note](https://fangnster.pages.dev/notes/agent-rsi-tradeoff/)
+The simulations vary how agents select examples while keeping the learning algorithm fixed. The [proposed coding-agent evaluation](protocol/) compares fixed repair steps, adaptive steps with a fixed rule for retaining lessons, and agents that can also revise that rule. All three share the same model, tools and budget. Freeze the rules before changing repositories, then compare the first test written, hidden-test results and total cost. Cross-repository results are still pending.
 
 ## Data and citation
 
