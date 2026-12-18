@@ -1,6 +1,6 @@
 # AgentRSI data guide
 
-[Overview](README.md) · [中文概览](README.zh.md) · [Research homepage](https://fangnster.pages.dev/research/agent-rsi/)
+[Overview](README.md) · [Research homepage](https://fangnster.pages.dev/research/agent-rsi/) · [Simplified Chinese](DATA.zh.md)
 
 Ning Fang · Simulation notes published 16 and 18 December 2026
 
@@ -36,12 +36,3 @@ The four retention intervals use 50,000 resamples of 768 environment pairs, with
 ## 296 · Matched and transfer performance
 
 [Changes in mean savings](experiments/296/tradeoff.csv) match the [website CSV](https://fangnster.pages.dev/figures/tradeoff.csv). Each row compares replacement with no replacement for one teacher type, environment and batch. Units are normalized cost saved per million inputs. The 6,912 matched and 2,304 transfer cases include cases without a swap. A and B are historical batches. Values are rounded to six decimals. To check whether the recursive group gained more on transfer, subtract the fixed group’s change from its change within each batch. The estimates are −0.004178 in A and +0.002297 in B.
-
-## 数据口径
-
-第 282 至 285 轮各有 1,536 个模拟环境。第 296 轮使用两批历史模拟。图表主表与网站发布的 CSV 一致。汇总值可以用来核算差值、比例和重画图表。逐次模拟记录未公开，无法仅靠汇总表重算区间或重跑实验。
-
-- **282** 的分数是每百万次输入节省的归一化成本，越高越好。差值表按试学后选择组减去对照组计算。第二行两组的正式学习预算相同。
-- **283** 的保留比例以原选择相对随机继承的优势为分母。原始条件定义为 100%，区间留空。0% 表示与随机继承持平，负数表示优势反转。更换环境的两组另列在单独的表里。
-- **284–285** 的图只画第 284 轮中第三代减第二代的三项差值，区间对九项比较统一校正。第 285 轮的 15 项主要比较另见正文。两轮结果不能合并计数。
-- **296** 按批次、环境和教师类型分别计算换题后减去换题前的平均得分差。原环境 6,912 场、迁移 2,304 场，均包含未触发换题的场次。迁移时，递归组增量减去固定组增量，甲批为 −0.004178，乙批为 +0.002297。两张图都以每百万输入节省的归一化成本为单位。
