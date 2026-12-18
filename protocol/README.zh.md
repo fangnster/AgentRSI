@@ -2,7 +2,7 @@
 
 # 智能体学会了修错，还是多试了一次？
 
-[方宁博士](https://fangnster.pages.dev/zh/about/) · 2026-12-16 · [网站原文](https://fangnster.pages.dev/zh/notes/testing-agent-learning/)
+[方宁](https://fangnster.pages.dev/zh/about/) · 2026-12-16 · [网站原文](https://fangnster.pages.dev/zh/notes/testing-agent-learning/)
 
 同一个错误第二次改对了，我还不能确定智能体学到了什么。我更想换一个代码库，看它第一步做什么。
 

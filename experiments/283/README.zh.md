@@ -2,7 +2,7 @@
 
 # 换一批样本，原来的学习优势还能留下多少？
 
-[方宁博士](https://fangnster.pages.dev/zh/about/) · 2026-12-16 · [网站原文](https://fangnster.pages.dev/zh/notes/agent-rsi-transfer/)
+[方宁](https://fangnster.pages.dev/zh/about/) · 2026-12-16 · [网站原文](https://fangnster.pages.dev/zh/notes/agent-rsi-transfer/)
 
 我先看两份经验各自带出的下一代表现如何，再挑出较好的那份。之后我固定这个选择，换一批教学样本，看看之前挑中的那份还能不能占优。
 

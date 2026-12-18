@@ -2,7 +2,7 @@
 
 # How much feedback should an agent spend choosing what to learn?
 
-[Ning Fang, PhD](https://fangnster.pages.dev/about/) · 2026-12-16 · [Original note](https://fangnster.pages.dev/notes/agent-rsi-feedback-budget/)
+[Ning Fang](https://fangnster.pages.dev/about/) · 2026-12-16 · [Original note](https://fangnster.pages.dev/notes/agent-rsi-feedback-budget/)
 
 I gave an agent two ways to start its next round of learning. It could try both briefly, or pick one immediately and spend every remaining example on learning. I wanted to know what the trial bought.
 

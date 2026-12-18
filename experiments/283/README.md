@@ -2,7 +2,7 @@
 
 # How much of a learning advantage survives a new set of examples?
 
-[Ning Fang, PhD](https://fangnster.pages.dev/about/) · 2026-12-16 · [Original note](https://fangnster.pages.dev/notes/agent-rsi-transfer/)
+[Ning Fang](https://fangnster.pages.dev/about/) · 2026-12-16 · [Original note](https://fangnster.pages.dev/notes/agent-rsi-transfer/)
 
 I picked the better of two learning histories after seeing how their successors performed. Then I kept that choice fixed and changed what the next generation learned from.
 

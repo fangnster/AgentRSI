@@ -2,7 +2,7 @@
 
 # 先试学再选择，值得花掉三分之一的反馈预算吗？
 
-[方宁博士](https://fangnster.pages.dev/zh/about/) · 2026-12-16 · [网站原文](https://fangnster.pages.dev/zh/notes/agent-rsi-feedback-budget/)
+[方宁](https://fangnster.pages.dev/zh/about/) · 2026-12-16 · [网站原文](https://fangnster.pages.dev/zh/notes/agent-rsi-feedback-budget/)
 
 两份经验都值得试，但试过之后，留给正式学习的机会就少了。我想算算，先试一遍带来的好处，能不能抵得过这笔开销。
 

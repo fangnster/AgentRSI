@@ -2,7 +2,7 @@
 
 **智能体改了自己的学习规则，换个任务还有用吗？**
 
-[方宁博士](https://fangnster.pages.dev/zh/about/) · [研究主页](https://fangnster.pages.dev/zh/research/agent-rsi/) · [English](README.md)
+[方宁](https://fangnster.pages.dev/zh/about/) · [研究主页](https://fangnster.pages.dev/zh/research/agent-rsi/) · [English](README.md)
 
 一个编程智能体可以修改修错的步骤，也可以修改自己筛选经验的规则。我做 AgentRSI，想知道在相同预算下，允许它改这条规则，究竟能多带来多少好处。
 

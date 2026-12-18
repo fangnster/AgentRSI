@@ -2,7 +2,7 @@
 
 **Does a better learning rule help on the next task?**
 
-[Ning Fang, PhD](https://fangnster.pages.dev/about/) · [Research homepage](https://fangnster.pages.dev/research/agent-rsi/) · [中文](README.zh.md)
+[Ning Fang](https://fangnster.pages.dev/about/) · [Research homepage](https://fangnster.pages.dev/research/agent-rsi/) · [中文](README.zh.md)
 
 I built AgentRSI to study recursive self-improvement in AI agents. A coding agent can change how it fixes a bug. It can also change how it decides which lessons to keep. I want to know what that second change buys when both agents have the same budget.
 

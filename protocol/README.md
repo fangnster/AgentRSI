@@ -2,7 +2,7 @@
 
 # Did the coding agent learn, or did it just get another try?
 
-[Ning Fang, PhD](https://fangnster.pages.dev/about/) · 2026-12-16 · [Original note](https://fangnster.pages.dev/notes/testing-agent-learning/)
+[Ning Fang](https://fangnster.pages.dev/about/) · 2026-12-16 · [Original note](https://fangnster.pages.dev/notes/testing-agent-learning/)
 
 I’d be reluctant to call a second successful patch evidence of learning. I’d rather give the agent a different repository and see what it does first.
 
